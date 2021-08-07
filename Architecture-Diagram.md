@@ -1,1 +1,0 @@
-![Architecture Diagram](https://raw.githubusercontent.com/dannyvc95/agile-dashboard-microservices/main/Architecture%20Diagram.png)
